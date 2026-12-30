@@ -1,6 +1,8 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
         LinkedHashMap<String,Integer> hm=new LinkedHashMap<>();
+        if(arr.length<k)
+         return "";
         for(String s:arr){
             hm.put(s,hm.getOrDefault(s,0)+1);
         }
